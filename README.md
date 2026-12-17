@@ -2,7 +2,20 @@
 
 This small command-line demonstration checks whether a recorded claim currently stands, was withdrawn, needs care, has no record, or cannot be answered. The study is sound, one claim drawn from it is not, and a machine can tell the difference.
 
+## Get it
+
+You need Python 3.10 or later and nothing else.
+
+```text
+git clone https://github.com/kakali-bandyopadhyay/claim-standing.git
+cd claim-standing
+```
+
+Without Git, use Code, then Download ZIP, on the repository page.
+
 ## Run it
+
+The examples use Windows PowerShell. On a Mac or Linux, type `python3` in place of `python`, and `echo $?` in place of `echo $LASTEXITCODE`.
 
 ```text
 PS> python claim_check.py tsmom-exclusion-bound
