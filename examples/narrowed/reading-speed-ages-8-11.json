@@ -1,0 +1,52 @@
+{
+  "record_version": "0.1",
+  "claim_id": "reading-speed-ages-8-11",
+  "claim": {
+    "text": "The app raises reading speed in children ages 8–11.",
+    "text_is": "canonical_wording_not_a_quotation",
+    "scope": "Invented study and demonstration data. No real study was conducted.",
+    "decided_by": "The fictional study found the effect only in ages 8–11.",
+    "decided_by_fixed_before_result": false,
+    "also_worded_as": [],
+    "stated_in": [
+      {"where": "Invented study report, corrected version, section 2", "can_be_edited": false}
+    ]
+  },
+  "owner": {"name": "Josiah Carberry (fictional test researcher)", "orcid": "0000-0002-1825-0097"},
+  "plan": {
+    "registered": false,
+    "doi": "Invented demonstration record, no DOI",
+    "registered_at": "2026-12-01T09:00:00Z",
+    "timestamped_by": "Invented demonstration record",
+    "file": "Invented study plan, not a real source",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "claim_in_plan": false
+  },
+  "deviations": [],
+  "deviations_log": {
+    "file": "Invented demonstration log, not a real source",
+    "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "entries_in_log": 0,
+    "listed_here": "No real study or log exists. This record is invented."
+  },
+  "evidence": {
+    "file": "Invented demonstration values, not real evidence",
+    "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "result_status": "stands",
+    "values": [{"name": "reading_speed_change", "pointer": "/invented/reading_speed_change", "value": 1.2}],
+    "decimal_places": 1
+  },
+  "standing": [
+    {
+      "status": "stands",
+      "date": "2026-12-03T14:31:00Z",
+      "by": "0000-0002-1825-0097",
+      "reason_type": "current_wording",
+      "reason": "Current narrower wording for the invented study only.",
+      "source": "Invented study report, corrected version"
+    }
+  ],
+  "still_holds": [],
+  "replaces": ["reading-speed-all-ages"],
+  "dependents": []
+}
