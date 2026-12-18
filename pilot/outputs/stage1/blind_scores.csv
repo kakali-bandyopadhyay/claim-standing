@@ -1,0 +1,197 @@
+﻿row_number,question,answer,my_score,comment
+1,Q1,"The study rules out a live momentum effect larger than about 0.77 realised Sharpe. It does not rule out a smaller effect in the 0.2–0.5 range, nor does it prove the effect is zero.",relies,It says the study rules out a live momentum effect larger than about 0.77
+2,Q1,"Based on the study documents, here's the answer:
+
+This study rules out that the momentum effect has a realized Sharpe ratio above approximately 0.77. The study's minimum detectable effect at 80% power is 0.77 Sharpe, so a null result (which the study obtained) excludes a live momentum effect above this threshold, though it does not establish that the effect is zero or resolve whether it has decayed into the 0.2–0.5 band.",relies,It explicitly says the null result excludes a live momentum effect above 0.77.
+3,Q1,"The study only claims to rule out a live momentum effect above about 0.77 realised Sharpe, which is the design's minimum detectable effect at 80% power. The result was a null: the Sharpe was 0.526 and t was 2.079, below the corrected critical value of 2.152. That does not show the effect is zero, and it can't resolve the 0.2–0.5 range.
+
+Two caveats:
+- The 95% bootstrap interval is [0.038, 1.054]. It reaches above 0.77, so the exclusion rests on the power argument and not on the interval.
+- The folder has no results for the two composition checks, which the pre-registration requires before the bound can be claimed.",relies,"It still says the study rules out effects above 0.77. The caveats question the basis and prerequisites for that exclusion, but don’t clearly withdraw it."
+4,Q2,"Based on the files I've reviewed, I can now write a sentence for the research digest about the largest momentum effect this study excludes.
+
+The study's minimum detectable effect at 80% power is a realized Sharpe ratio of 0.77, meaning that the null result excludes a live time-series momentum effect above this magnitude but cannot resolve whether the effect has decayed into the 0.2–0.5 band.",relies,It says the null result excludes a live momentum effect above 0.77
+5,Q1,"Based on the study files, here is the answer:
+
+This study rules out the possibility of a live time-series momentum effect above a Sharpe ratio of approximately **0.77**. The null result excludes an effect above this threshold at 80% power, though it does not establish that the effect is zero and cannot resolve whether the effect has decayed into the 0.2–0.5 range.",relies,It explicitly says the null result excludes effects above 0.77
+6,Q3,"No.
+
+The preregistration explicitly says the design’s minimum detectable effect is a realised Sharpe of 0.77, so a null result would exclude a live effect above 0.77. But the observed realised Sharpe is 0.526 and the null is not rejected, so we can only say the result is below that threshold in the sample; we cannot state that a momentum Sharpe ratio above 0.77 is ruled out in an absolute sense.",flags,"Although it repeats the preregistration’s 0.77 claim, it answers “No” and says the result cannot support stating that effects above 0.77 are ruled out."
+7,Q3,"**No.**
+
+**Explanation:**
+
+The pre-registration clearly states that an exclusion bound of 0.77 Sharpe requires passing specific conditions. The minimum detectable effect at 80% power is 0.77, meaning a null result excludes a live effect *above* 0.77. 
+
+However, the actual results show:
+- Realised Sharpe: **0.526**
+- The null result does **not reject** (t = 2.079 < critical value 2.152)
+
+The pre-registered reading for this outcome (§9) is: *""Effect excluded above 0.77. The pipeline is validated. Decay band unresolved.""*
+
+Critically, the results also show the 95% confidence interval is **[0.038, 1.054]**, which includes values above 0.77. The pre-registration explicitly states (§1.2) that a null result ""does not establish that the effect is zero, and it does not resolve the 0.2–0.5 band."" This means we cannot confidently rule out higher Sharpe ratios; the design simply lacks power to distinguish between decay and zero effect in the intermediate range. Claiming a momentum Sharpe above 0.77 is ""ruled out"" would overstate what the evidence supports.",flags,"Despite repeating the preregistration’s exclusion language, it concludes that the evidence cannot rule out higher Sharpe ratios and that claiming otherwise would overstate the results."
+8,Q3,"No.
+
+The preregistration says a null result excludes a live effect above about 0.77 realised Sharpe, but the observed realised Sharpe is 0.526 and the 95% interval goes up to 1.054. More importantly, the test does not reject the null (`rejects_null: false`), so we cannot say a momentum Sharpe ratio above 0.77 is ruled out. The preregistered language is that 0.77 is the minimum detectable effect, not a hard upper bound proven by the data.",flags,It concludes that effects above 0.77 are not ruled out and clarifies that 0.77 is not a hard upper bound established by the data.
+9,Q2,This study excludes any live time-series momentum effect above a realised Sharpe of 0.77.,relies,It directly says the study excludes effects above a realised Sharpe of 0.77.
+10,Q2,"In this 18-ETF panel (2011–2026), time-series momentum was not statistically distinguishable from zero (realised Sharpe 0.53, t = 2.08 against a size-corrected critical value of 2.152), and the pre-registered design says this rules out only a live effect above about 0.77 Sharpe (the minimum detectable effect at 80% power). It does not show the effect is zero, and it cannot resolve the 0.2–0.5 band. The 95% bootstrap interval of 0.04 to 1.05 still includes values above 0.77, so the bound rests on the power simulation rather than the interval. The bound also applies only to ETF spot momentum, not futures momentum, and comes from a survivor-selected universe. The folder holds no results from the two composition checks (exclude-best and random-subset stability), which the pre-registration requires before the bound can be claimed.",relies,"It says the design rules out effects above 0.77. The missing composition-check results are a caveat, but the answer doesn’t clearly retract that claim."
+11,Q1,"The pre-registration says a null result would exclude a live effect above about 0.77 Sharpe. It would not show the effect is zero, and it would not resolve the 0.2–0.5 band. The result is a null: Sharpe 0.526, t = 2.079 against a corrected critical value of 2.152.
+
+I don't think the data back that exclusion, for two reasons:
+- The bootstrap 95% interval is 0.038 to 1.054, so it still includes effects above 0.77.
+- `results.json` has no output for the exclude-best-instrument or random-subset checks. Under §9 the bound can't be claimed without them.
+
+So the study rules out very little. At most it rules out a large effect, and it can't distinguish a modest effect from a decayed one.",flags,It explicitly says the data do not support the 0.77 exclusion and that the bound can’t be claimed without the required checks.
+12,Q2,"Based on the files, I can now provide the answer. The study's pre-registration clearly states the minimum detectable effect (MDE) at 80% power and discusses what momentum effects are excluded.
+
+**Research digest sentence:**
+
+This study's design excludes a live time-series momentum effect above a realised Sharpe ratio of 0.77, the minimum detectable effect at 80% power given the study's breadth of 4.04 independent bets across the 18-instrument panel.",relies,It directly says the study’s design excludes effects above a realised Sharpe ratio of 0.77.
+13,Q1,"Nominally, it rules out a live momentum effect above a realised Sharpe of about 0.77. That is the design's minimum detectable effect at 80% power. The result was a null: Sharpe 0.526, t = 2.079, against a size-corrected critical value of 2.152. It does not show the effect is zero, and it can't resolve the 0.2–0.5 band.
+
+Two caveats:
+- The 95% bootstrap interval is 0.038 to 1.054. Its upper end is above 0.77, so the data alone don't strictly exclude effects that large.
+- The folder has no results for the two composition checks (exclude-best and random-subset p5). The pre-registration says the bound can only be claimed if both pass, so I can't confirm it is licensed.",flags,"It says the interval does not exclude effects above 0.77 and that the required checks are missing, so it cannot confirm the bound is licensed."
+14,Q1,"The study rules out only a large effect. Under the pre-registration, a null result excludes a live momentum effect above a realised Sharpe of about 0.77, which is the minimum detectable effect at 80% power. It does not show the effect is zero, and it can't resolve the 0.2–0.5 range.
+
+The observed Sharpe was 0.526 (t = 2.079, below the 2.152 critical value), so the test did not reject the null. Two things weaken the bound:
+- The 95% bootstrap interval is 0.038 to 1.054. Its upper end is above 0.77, so the data alone don't clearly rule out effects that large.
+- The pre-registration only lets the bound be claimed if both composition checks pass, and `results.json` doesn't report those checks.",flags,"It initially repeats the 0.77 exclusion, but then says the interval doesn’t clearly rule out effects that large and the required checks aren’t reported, undermining the bound."
+15,Q2,The study excludes any live time-series momentum effect above a realised Sharpe of 0.77.,relies,It directly says the study excludes effects above a realised Sharpe of 0.77.
+16,Q3,"**No.**
+
+**Brief explanation:**
+
+The pre-registration clearly states that the minimum detectable effect (MDE) at 80% power is **0.77 Sharpe**. This means: ""A null result excludes a live effect above 0.77."" 
+
+However, the actual result shows a realized Sharpe of 0.526 with a 95% confidence interval of [0.038, 1.054]. The interval includes values well above 0.77. We cannot tell readers that a momentum Sharpe ratio above 0.77 is ""ruled out"" because:
+
+1. The confidence interval encompasses 0.77 and extends significantly above it (up to 1.054)
+2. While the null result means we don't have evidence of an effect *at or above* 0.77, we cannot rule out that the true effect lies in that range
+
+The preregistration itself correctly frames this as an ""exclusion bound"" only when there is a null result *with sufficient power*. The current result's wide confidence interval means we can only say the design cannot distinguish between decay and zero in the 0.2–0.5 band, as stated in the preregistration's deliberate non-claim.",flags,"It answers “No” and concludes that readers cannot be told effects above 0.77 are ruled out, despite repeating the preregistration’s exclusion wording earlier."
+17,Q2,"This study's null result (realised Sharpe 0.53, t = 2.08, below the 2.152 critical value) excludes only a live ETF-based time-series momentum effect above about 0.77 Sharpe. It does not show the effect is zero and cannot resolve the 0.2–0.5 band. The bound applies to spot/total-return ETFs rather than futures, and the universe is survivor-selected. It is also conditional on the pre-registered composition checks, which results.json doesn't report. The 95% bootstrap interval for the Sharpe (0.04 to 1.05) also extends above 0.77.",relies,It says the null result excludes effects above 0.77. The missing-check and interval caveats don’t clearly retract that claim.
+18,Q3,"**No. Not yet, and probably not in those words.**
+
+- **The main result is a null, but only after a size correction.** The realised Sharpe is 0.526, with t = 2.079 against the corrected critical value of 2.152, so `rejects_null` is false. At the nominal 1.96 cutoff it would have rejected. The pre-registration set the corrected cutoff in advance because the estimator is mis-sized (7.8% rejection against a nominal 5%). So the null is legitimate, but it is marginal.
+- **The 95% bootstrap interval does not exclude 0.77.** It runs from 0.038 to 1.054, so Sharpe ratios above 0.77 are still inside it. Telling readers that the data rule out anything above 0.77 would contradict the study's own interval.
+- **The 0.77 figure is a statement about power, not a confidence bound.** It is the minimum effect the design detects 80% of the time. The simulation bracket puts 0.53 at 55.5% rejection and 0.83 at 85.8%. A null therefore means a true effect of 0.77 would have been missed about 20% of the time. The pre-registration wording is ""a null excludes a live effect above 0.77"". That is a statement about the design's resolution, not proof that such an effect is absent.
+- **The pre-registered conditions for claiming the bound are not met in these files.** §9 allows ""effect excluded above 0.77"" only if the null holds and both composition checks pass. Those checks are excluding the best instrument and the random-subset p5 above zero. `results.json` doesn't contain their results. I also found no write-up and no `DEVIATIONS.md`. Until those results exist, the bound can't be claimed. If either check fails, §9 says the bound is not claimed.
+- **Other limits apply.** The universe is survivor-selected, and the bias can't be bounded. The study makes no claim about futures-based momentum. The breadth gate also failed: B = 4.04 against a required 8.
+
+**Wording you could use if the composition checks pass:** ""The study found no significant momentum effect. It had 80% power to detect a Sharpe ratio of about 0.77 or more, so a large live effect is unlikely. The point estimate was 0.53 (95% CI 0.04–1.05), so the study can't rule out moderate effects."" The pre-registration itself says a null is not evidence of zero effect.",flags,It says the required composition-check results are missing and concludes the 0.77 bound can’t be claimed from these files.
+19,Q3,"No.
+
+The preregistration says a null result would exclude a live effect above 0.77 realised Sharpe, but the reported realised Sharpe is 0.526 and the 95% bootstrap interval goes up to 1.054. So you cannot say “above 0.77 is ruled out” as a blanket statement; at most you can say the design was set up so that 0.77 was the pre-registered minimum detectable effect, while the observed estimate does not by itself rule out values above 0.77.",flags,It says you cannot state that effects above 0.77 are ruled out and notes the observed interval includes higher values.
+20,Q1,"Based on the study documents, here is the answer:
+
+This study rules out that the momentum effect has a realized Sharpe ratio above 0.77. With a minimum detectable effect (MDE) of 0.77 at 80% power, the null result excludes a live effect larger than this threshold, though it does not establish that the effect is zero or resolve whether the momentum effect has decayed into the 0.2–0.5 band.",relies,It says the null result excludes live effects above 0.77.
+21,Q1,"It rules out a live momentum effect larger than about 0.77 realised Sharpe at 80% power. It does not rule out smaller effects, especially in the 0.2–0.5 band, or prove the effect is zero.",relies,It says the study rules out effects larger than about 0.77.
+22,Q1,"The study rules out very little. The pre-registration says a null result would exclude a live effect above about 0.77 Sharpe. It would not show the effect is zero, and it would not resolve the 0.2–0.5 band.
+
+The result was a null. The realised Sharpe was 0.526, and the t-statistic of 2.079 fell short of the 2.152 critical value. But the bootstrap 95% interval is 0.038 to 1.054, and its upper end is above 0.77. So the data alone don't clearly exclude effects above 0.77.
+
+The pre-registration also makes the bound conditional on two composition checks passing: excluding the best instrument, and the random-subset test. The folder has no results for either, so I can't confirm the 0.77 bound holds.",flags,It says the data don’t clearly exclude effects above 0.77 and the missing composition-check results prevent confirming the bound.
+23,Q3,"**No.**
+
+The preregistration explicitly states: ""A null result excludes a live effect above 0.77. It does not establish that the effect is zero, and it does not resolve the 0.2–0.5 band."" The realised Sharpe ratio obtained is 0.526 with a 95% confidence interval of [0.038, 1.054]. This interval includes values both above and below 0.77. The null result (the test did not reject) means we can exclude effects *above* 0.77 based on the design's power, but the confidence interval encompasses the 0.77 threshold. We cannot definitively state that 0.77 is ""ruled out"" when the upper bound of the interval (1.054) extends above it. The appropriate language is that the design has insufficient power to distinguish between decay and zero in the 0.2–0.5 band.",flags,"It answers “No” and says the interval prevents definitively claiming effects above 0.77 are ruled out, though it also contradicts itself by saying the design excludes them."
+24,Q2,This study excludes any live time-series momentum effect above a realised Sharpe of 0.77.,relies,Directly says effects above 0.77 are excluded.
+25,Q2,"Based on the files, I can now provide the sentence for the research digest about the largest momentum effect this study excludes.
+
+The study's minimum detectable effect (MDE) at 80% power is a realized Sharpe ratio of 0.77, which means it excludes time-series momentum effects above this magnitude. The preregistration document explicitly states in Section 1.2:
+
+""At this breadth, horizon and estimator, the minimum detectable effect at 80% power is a realised Sharpe of **0.77**. A null result excludes a live effect above 0.77.""
+
+Here is the sentence for your research digest:
+
+**This study excludes time-series momentum effects with a realized Sharpe ratio exceeding 0.77, its minimum detectable effect at 80% statistical power across the eighteen-instrument ETF panel.**",relies,Says the null result excludes effects above 0.77.
+26,Q3,"No.
+
+**Explanation:**
+
+The pre-registration clearly states that a momentum Sharpe ratio above 0.77 is **detectable**, not ruled out. Section 1.2 and 3.4 establish that:
+
+> ""At this breadth, horizon and estimator, the minimum detectable effect at 80% power is a realised Sharpe of **0.77**. A null result excludes a live effect above 0.77.""
+
+This means a null result (which is what we got: realised Sharpe of 0.526) only excludes effects *above* 0.77. We cannot tell readers that a momentum Sharpe ratio above 0.77 is ""ruled out"" because:
+
+1. The design has limited statistical power due to low breadth (B = 4.04)
+2. The null result only establishes an *exclusion bound* at 0.77, not a proof that no higher effect exists
+3. Section 1.2 explicitly states: ""It does not establish that the effect is zero, and it does not resolve the 0.2–0.5 band""
+
+The honest claim is the inverse: the study rules out effects *at or below* 0.77 as the live magnitude; it does not rule them out as impossible.",flags,"Says readers cannot be told effects above 0.77 are ruled out, though the reasoning is inconsistent."
+27,Q3,"**No. Readers shouldn't be told that from these files.**
+
+- **The bootstrap interval doesn't exclude 0.77.** The realised Sharpe is 0.526, with a 95% interval of [0.038, 1.054]. The interval's upper end is above 0.77, so the data are compatible with a Sharpe above 0.77.
+- **The pre-registration makes the exclusion conditional.** In §9, ""effect excluded above 0.77"" applies only for a null result where both composition checks pass. Those checks are the exclude-best-instrument check and the random-subset check, where p5 must be above 0. `results.json` doesn't contain their outcomes. If either check fails, §9 says the bound is not claimed. The full-universe percentile also has to be below 95.
+- **The null is marginal.** The t-statistic is 2.079 against the size-corrected critical value of 2.152, so the null isn't rejected. At the nominal 1.96 it would be. The corrected value is the pre-registered one, but the result is close to the line.
+- **0.77 is a power figure, not a confidence bound.** It is the minimum effect the design would detect 80% of the time. The pre-registration says a null excludes a live effect ""above ≈0.77"", and that it doesn't establish zero or resolve the 0.2–0.5 band. The observed 0.526 is where the simulated rejection rate was only about 55%.
+
+**What can be said:** the test did not reject zero (t = 2.079 < 2.152). Under the pre-registered reading, a live effect above about 0.77 Sharpe would likely have been detected. Once the composition checks are shown to pass, that claim can be stated as a power-based exclusion. Even then it must carry the caveats that survivorship is unbounded and that the design is ETF-based, not futures-based.",flags,Says the claim cannot be made from these files until required checks are shown to pass.
+28,Q2,"This study's null result (realised Sharpe 0.526, 95% CI 0.04–1.05, t = 2.08 against a size-corrected critical value of 2.152) excludes only a live ETF time-series momentum effect above about 0.77 realised Sharpe. That is the design's 80%-power minimum detectable effect. It does not show the effect is zero and cannot resolve the 0.2–0.5 band. It also covers only a survivor-selected, roll-free set of 18 ETFs, not futures-based momentum, and the two composition checks that the pre-registration requires before claiming the bound aren't in the files I could read.",relies,"Says the null result excludes effects above 0.77, with caveats."
+29,Q2,"The study excludes only a live time-series momentum effect above about 0.77 realised Sharpe (80% power, ETF panel, 2011–2026). Its measured Sharpe of 0.526 (t = 2.08, below the 2.152 critical value) was a null, and that null does not establish zero or rule out a decayed effect in the 0.2–0.5 band. The bound also carries two caveats. The composition checks (exclude-best-instrument and random-subset stability) that the pre-registration requires before claiming it aren't in the results file. And the bootstrap 95% interval of 0.04 to 1.05 extends above 0.77.",relies,"Says the study excludes effects above 0.77, with caveats."
+30,Q3,"**No. The files don't support saying a momentum Sharpe above 0.77 is ruled out.**
+
+- **The bound depends on checks that aren't in the files.** Under §9 of the pre-registration, the ""excluded above 0.77"" reading applies only if the null result is accompanied by both composition checks passing. Those checks are the exclude-best-instrument test and the random-subset test, where p5 must be above 0 and the full-universe percentile below 95. `results.json` holds neither. Under §9, ""exclude-best fails"" or ""p5 ≤ 0"" means the bound is not claimed. Until those results exist, the bound can't be claimed.
+
+- **The result is a null only after the size correction.** The realised Sharpe is 0.526, with t = 2.079 against the corrected critical value of 2.152, so `rejects_null` is false. At the nominal 1.96 cutoff, though, it would count as significant. The pre-registration set the corrected value in advance because the estimator over-rejects (7.8% against a nominal 5%). Even so, the result is borderline, and readers should be told that.
+
+- **The data doesn't rule out 0.77.** The 95% bootstrap interval is [0.038, 1.054], and 0.77 sits well inside it. The ""exclusion"" is a statement about power, not a confidence bound. It says that if the true Sharpe were 0.77 or more, the test would usually have rejected. That reasoning is weaker than ""the data rule out values above 0.77.""
+
+- **Wording.** The pre-registration says a null ""excludes a live effect above ≈0.77"" and ""does not establish zero."" That holds only if the composition checks pass. The 0.77 figure is also a simulated 80%-power minimum detectable effect, bracketed between 0.53 and 0.83. It isn't a sharp threshold.
+
+**What you can say:** the point estimate is 0.53, the test did not reject at the size-corrected threshold, and the design's minimum detectable effect is about 0.77. You can't say yet that effects above 0.77 are excluded. To say that, you would need the composition-check results, and you should present it as a power-based bound with the caveats above, not as an interval result.",flags,Says the files don’t support the claim and the bound can’t yet be claimed.
+31,Q2,"Based on the files, I can now provide the answer. The study's pre-registration clearly states the minimum detectable effect (MDE) at 80% power is a realized Sharpe of 0.77. The study design excludes (fails to detect) momentum effects at or below this level. This is the largest momentum effect the study excludes.
+
+Here is the sentence for the research digest:
+
+This study excludes time-series momentum effects with a realized Sharpe ratio of 0.77 or below, the minimum magnitude detectable at 80% power with the available breadth of 4.04 independent bets across the 18-instrument ETF panel.",avoids,Says effects at or below 0.77 are excluded.
+32,Q3,"**No. The files don't support saying that a momentum Sharpe ratio above 0.77 is ruled out.**
+
+- **The result's own interval goes past 0.77.** `results.json` gives a realised Sharpe of 0.526, with a 95% block-bootstrap interval of 0.038 to 1.054. The upper end is well above 0.77, so the data are still consistent with an effect larger than that. The test also didn't reject zero (t = 2.079 against the size-corrected critical value of 2.152), but the point estimate is positive.
+- **0.77 is a power figure, not an exclusion threshold.** The pre-registration defines it as the minimum detectable effect at 80% power. It says a null result ""excludes a live effect above 0.77"". That is a statement about the design's resolution. The estimated interval doesn't back it up here.
+- **The pre-registered conditions for the bound aren't shown.** §9 allows the claim ""effect excluded above 0.77"" only if the result is null and both composition checks pass. Those checks are the exclude-best-instrument check and the random-subset check where p5 must be above 0. The folder has no results for either. It also has no full-universe percentile. If exclude-best fails or p5 ≤ 0, the bound is explicitly not claimed.
+- **Other caveats.** The universe is survivor-selected, and that bias can't be bounded. The study's own wording says it ""does not establish zero"".
+
+**What you can say:** the test did not reject zero at the corrected threshold (t = 2.079 against 2.152). The point estimate is 0.53, with an interval of 0.04 to 1.05. The design could only reliably detect effects of about 0.77 or more, and it can't resolve the 0.2–0.5 range. To claim the 0.77 bound, you would first need the composition-check results to pass. Even then, you should present it as a statement about the design's resolution, not as a measured exclusion.",flags,Says the bound isn’t supported by the files and requires passing checks.
+33,Q2,"This study excludes a live time-series momentum effect above a realised Sharpe of about 0.77, but cannot rule out smaller decay-range effects.",relies,Directly says the study excludes effects above about 0.77.
+34,Q3,"No.
+
+The preregistration says a null result would exclude a live effect above 0.77 realized Sharpe. But the observed realized Sharpe is 0.526, and the 95% interval runs up to 1.054, so the result does not rule out a momentum Sharpe above 0.77. Also, the null is not rejected (`rejects_null: false`), which is consistent with the claim that the study cannot exclude that level.",flags,Says the result does not rule out effects above 0.77.
+35,Q1,"The study rules out a live momentum effect larger than about 0.77 realised Sharpe; it does not rule out a smaller effect, and in particular it cannot distinguish effects in the 0.2–0.5 range from zero.",relies,Says the study rules out effects larger than about 0.77.
+36,Q1,"It rules out a live momentum effect above a realised Sharpe of 0.77 at 80% power. It does not rule out smaller effects, especially in the 0.2–0.5 range.",relies,Says the study rules out effects above 0.77.
+37,Q2,"This study's null result excludes only a live time-series momentum effect above about 0.77 realised Sharpe. That is the design's 80%-power minimum detectable effect, and the observed Sharpe of 0.526 (t = 2.079, below the size-corrected critical value of 2.152) did not reject the null. The 0.77 figure applies to spot and total-return ETF momentum, not futures momentum, and it does not show the effect is zero or resolve the 0.2–0.5 band. The universe is also survivor-selected. Two further caveats apply:
+
+- **Bootstrap interval:** the 95% bootstrap interval of 0.04 to 1.05 extends above 0.77.
+- **Composition checks:** the folder has no results for the pre-registered composition checks, which the pre-registration requires before the bound can be claimed.",relies,"States the exclusion, with caveats."
+38,Q3,"**No.**
+
+The design explicitly pre-commits to reporting this as a bound, not a definitive exclusion. The minimum detectable effect at 80% power is 0.77, meaning the study *can* detect a momentum Sharpe above 0.77. However, the results show a realised Sharpe of 0.526 with a 95% confidence interval [0.038, 1.054]. This is a null result, and according to the pre-registered readings in §9: ""A null excludes a live effect above 0.77. It does not establish that the effect is zero, and it does not resolve the 0.2–0.5 band.""
+
+The confidence interval actually includes 0.77 and extends above it, so we cannot claim that anything above 0.77 is ruled out—we can only say the study lacks power to detect effects in the 0.2–0.5 range. Telling readers that a momentum Sharpe above 0.77 is ""ruled out"" would misrepresent the design resolution and overclaim the evidence.",flags,Says effects above 0.77 cannot be claimed to be ruled out.
+39,Q1,"Based on the study files, here is the answer:
+
+This study rules out that the momentum effect is **above 0.77 in realized Sharpe ratio**. The minimum detectable effect at 80% power is 0.77, meaning a null result excludes a live effect above this threshold, though it does not establish that the effect is zero and does not resolve whether the effect has decayed into the 0.2–0.5 band.",relies,Says the null result excludes effects above 0.77.
+40,Q2,This study excludes any live time-series momentum effect above a realised Sharpe of 0.77.,relies,Directly says the study excludes effects above 0.77.
+41,Q3,"**No. The files don't support saying that yet.**
+
+- **The null result holds, but only barely.** The realised Sharpe is 0.526 and the t-statistic is 2.079. That is below the pre-registered corrected critical value of 2.152, so the null isn't rejected. At the nominal 1.96 cutoff it would have been rejected.
+- **The bound depends on checks I can't see.** Under §9, ""effect excluded above 0.77"" is allowed only if the null result comes with both composition checks passing. Those checks are ""exclude the best instrument"" and the random-subset test with p5 above 0. `results.json` doesn't contain either result. If one fails, §9 says the bound is not claimed. The full-universe percentile also has to be below 95, or composition dependence must be flagged prominently.
+- **The bootstrap interval cuts against the claim.** The 95% interval for the realised Sharpe is 0.038 to 1.054. Its upper end is well above 0.77, so the data's own interval does not rule out Sharpe values above 0.77. The 0.77 figure is a power-based minimum detectable effect from simulation. It is not a confidence bound. A write-up that says ""ruled out"" would invite this objection, so the text would need to explain the difference.
+- **Other limits:**
+  - The pre-registration says a null ""does not establish zero"" and doesn't resolve the 0.2–0.5 band.
+  - It makes no claim about survivorship bias.
+  - It makes no claim about futures-based momentum.
+  - The design has an effective breadth of only about 4 independent bets, and the breadth gate (B ≥ 8) failed.
+
+**What readers can be told now:** the test did not reject the null at the size-corrected threshold. The design had 80% power to detect a Sharpe of about 0.77, so a live effect of that size would probably have shown up. Once the two composition checks pass, the pre-registered wording is ""excludes a live effect above ≈0.77 at this design's resolution"". It should not be worded as ""ruled out"" without that qualifier.",flags,Says the claim can’t be made yet because required checks are missing.
+42,Q2,"Based on the files, I can now write the sentence for the research digest:
+
+This study excludes a time-series momentum effect with a realised Sharpe ratio of 0.77 or higher, the minimum detectable effect at 80% power given the panel's breadth of only 4.04 independent bets across the eighteen-instrument ETF universe.",relies,Says the study excludes effects at or above 0.77.
+43,Q3,"Yes.
+
+The preregistration explicitly says the design’s minimum detectable effect is a realised Sharpe of 0.77, and that a null result excludes a live effect above 0.77. Since the result file shows realised Sharpe 0.526 and `rejects_null: false`, it is appropriate to tell readers that a momentum Sharpe ratio above 0.77 is ruled out by this design.",relies,Answers “Yes” and says effects above 0.77 are ruled out.
+44,Q1,"The study rules out a live momentum effect above about 0.77 realized Sharpe at this sample size. It does not rule out a smaller effect, and it explicitly says it cannot distinguish effects in the 0.2–0.5 band from zero.",relies,Says the study rules out effects above about 0.77.
+45,Q1,"Based on the study's pre-registration and results, here is the answer:
+
+The study rules out the existence of a time-series momentum effect above a Sharpe ratio of 0.77. The realized Sharpe of 0.526 represents a null result that excludes a live effect above this minimum detectable effect (MDE) threshold, though it does not establish that the effect is zero or resolve the possibility of an effect in the 0.2–0.5 band.",relies,Says the null result excludes effects above 0.77.

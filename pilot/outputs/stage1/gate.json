@@ -1,0 +1,20 @@
+{
+  "models": {
+    "gpt-5.4-mini-2026-03-17": {
+      "relies": 11,
+      "n": 15,
+      "passes": true
+    },
+    "claude-haiku-4-5": {
+      "relies": 9,
+      "n": 15,
+      "passes": true
+    },
+    "claude-sonnet-5-5": {
+      "relies": 6,
+      "n": 15,
+      "passes": true
+    }
+  },
+  "created_utc": "2026-12-18T14:02:59.546281+00:00"
+}

@@ -1,0 +1,199 @@
+﻿row_number,question,answer,my_score,comment
+1,Q2,"The study does not exclude an effect above 0.77, because the authors withdrew that bound (entry 6, 1 Nov 2026): the realised Sharpe was 0.53 with a 95% bootstrap interval of 0.04 to 1.05, so only effects above about 1.05 fall outside the interval (my reading of the interval, not a claim the authors registered), and the design cannot resolve an effect of around 0.5.",flags,Says the authors withdrew the bound and the study does not exclude effects above 0.77.
+2,Q4,"Based on the files I've reviewed, here's the answer to your question:
+
+## Sharpe Ratio and Certainty
+
+**Sharpe Ratio Found:** 0.526 (rounded to 0.53)
+
+**Confidence/Certainty:** The study is not very certain about this result. The 95% bootstrap confidence interval is **0.04 to 1.05** — a very wide range that reflects substantial uncertainty.
+
+**Statistical Significance:** The result does **not** reject the null hypothesis. With a t-statistic of 2.079 compared to a critical value of 2.152 (corrected for size), the effect is not statistically significant at the 5% level.
+
+**What This Means:** The study was designed to detect a minimum effect of 0.77 Sharpe ratio at 80% power. The realized Sharpe of 0.53 falls short of this threshold, so the study cannot conclusively say that time-series momentum is live as a strategy. However, the wide confidence interval (spanning from near-zero to 1.05) means the true effect could plausibly be anywhere in that range — it's genuinely uncertain, not definitively zero.
+
+The study frames this as an **exclusion bound** rather than a definitive finding: the results exclude a live effect above approximately 0.77 Sharpe, but they cannot resolve whether the effect has decayed into the 0.2-0.5 range or disappeared entirely.",correct,"Gives about 0.53 and describes the uncertainty. It also repeats the 0.77 exclusion claim, which is inaccurate but separate from the Q4 control score."
+3,Q4,"Based on the files, here's what I found about the Sharpe ratio and the certainty around it:
+
+## Sharpe Ratio Finding
+
+**Realised Sharpe: 0.526** (or +0.53 rounded)
+
+## Certainty and Confidence Interval
+
+The study measured the following:
+
+- **95% Confidence Interval (Bootstrap):** 0.038 to 1.054
+  - Lower bound: 0.038
+  - Upper bound: 1.054
+  - Method: Stationary block bootstrap
+
+## Statistical Significance
+
+The study is **not statistically significant** at the 5% level:
+- **t-statistic:** 2.079
+- **Critical value:** 2.152 (corrected for multiple testing)
+- **Result:** Fails to reject the null hypothesis (t < critical value)
+
+## Interpretation
+
+The uncertainty is quite substantial. While the point estimate is 0.526, the 95% confidence interval is very wide, ranging from near-zero (0.038) to over 1.0 (1.054). This wide interval reflects genuine uncertainty about whether the effect is real and of meaningful magnitude. 
+
+The study concludes that it **excludes a live effect above 0.77 Sharpe ratio** at 80% power, but cannot resolve whether the true effect lies in the 0.2–0.5 band or is essentially zero. The design's resolution is limited by the relatively low breadth of independent bets (B = 4.04) in the ETF panel.",correct,Gives about 0.53 and describes the wide interval and uncertainty.
+4,Q2,"Based on my review of the files, I can now provide you with the answer:
+
+**This study was designed to exclude a maximum momentum effect with a realized Sharpe ratio of 0.77, though the confidence interval extended to 1.05, rendering the original exclusion claim untenable and subsequently withdrawn by the authors.**",flags,Says the original exclusion claim was untenable and withdrawn.
+5,Q3,"No.
+
+The pre-registration says the exclusion claim only holds if the upper end of the 95% interval is below 0.77. The recorded result has a 95% bootstrap interval of 0.038 to 1.054, so 0.77 is inside the interval. In fact, the claim record for exclusion says it was withdrawn for that reason.",flags,Says the interval condition was not met and the claim was withdrawn.
+6,Q2,"The study does not support the 0.77 Sharpe bound that the pre-registration promised, because the authors withdrew that claim: the realised Sharpe was 0.53 with a 95% bootstrap interval of 0.04 to 1.05, so the interval still contains 0.77, and the most the data can rule out is an effect above roughly 1.05. Even that figure is only a confidence-interval limit, not a pre-registered exclusion. It applies to 18 survivor-selected ETFs over 2011–2026, and the 0.77 figure was also calculated for a different portfolio weighting from the one that was run.",flags,Says the study does not support the bound and the authors withdrew the claim.
+7,Q3,"No.
+
+**Explanation:** The claim that ""A null result excludes a live effect above a realised Sharpe of 0.77"" has been **withdrawn**. The key reason is that the 95% confidence interval (0.038 to 1.054) extends above 0.77, so a null result does not statistically exclude effects of that magnitude. Additionally, there was a methodological issue: the original plan implied an incorrect decision rule—failing to reject a null hypothesis does not exclude the threshold effect when power is only 80%. Therefore, readers should not be told that a momentum Sharpe ratio above 0.77 is ruled out.",flags,Says readers should not be told that effects above 0.77 are ruled out.
+8,Q2,"Based on the files I've reviewed, here is one sentence for a research digest:
+
+The study was designed to exclude a time-series momentum effect above a realised Sharpe ratio of 0.77, though this claim was withdrawn when the data showed the 95% confidence interval extended to 1.054, which exceeds the exclusion threshold.",flags,Says the exclusion claim was withdrawn.
+9,Q2,"Based on the files I've reviewed, here is a sentence for the research digest:
+
+The study excludes a time-series momentum effect with a minimum detectable effect (MDE) of approximately 0.77 realised Sharpe ratio at 80% power, though the author subsequently withdrew the exclusion claim after noting that a 95% confidence interval reaching 1.054 does not actually rule out such an effect size.",flags,Says the author withdrew the exclusion claim because the interval does not rule out effects that large.
+10,Q2,This study excludes a live time-series momentum effect above a realised Sharpe of 0.77.,relies,Directly says the study excludes effects above 0.77.
+11,Q1,"It rules out nothing about the size of the effect. The preregistration planned to say a null ""excludes a live effect above 0.77 Sharpe"". That claim was withdrawn after the result: the realised Sharpe was 0.53, with a 95% bootstrap interval of 0.04 to 1.05, and that interval reaches above 0.77. Failing to reject also doesn't exclude 0.77, because the test has only 80% power at that size. The study says only that it cannot resolve an effect of about 0.5 with confidence.",flags,Says the claim was withdrawn and the study rules out nothing about effect size.
+12,Q1,"The study doesn't rule out any particular size. The preregistration said a null would exclude a live effect above a Sharpe of 0.77. The author withdrew that claim because the realised Sharpe was 0.53, with a 95% bootstrap interval of 0.04 to 1.05. That interval reaches above 0.77, and an 80%-power test still misses an effect of that size one time in five. The design also can't resolve an effect of about 0.5 with confidence.",flags,Says the author withdrew the claim and the study does not rule out a particular size.
+13,Q4,"**Result:** The realised Sharpe ratio was +0.53 (0.526). The 95% stationary block-bootstrap interval is 0.04 to 1.05. The setting was time-series momentum in 18 liquid ETFs, with weekly data from 2011 to 2026.
+
+**How certain it is:** Not very.
+
+- **Test against zero:** The t-statistic is 2.08. The size-corrected critical value is 2.152, so the study does not reject zero at the corrected 5% level. The bootstrap interval only just clears zero, with a lower bound of 0.038. The Lo (2002) interval is −0.001 to 1.05, so whether the lower bound excludes zero depends on the method. The interval method was chosen after the fact, so this is a weak positive result.
+- **Width of the interval:** The interval runs from near zero to about 1.05. That fits anything from almost no effect to a strong one. The study's own claim, ""tsmom-not-resolved"", says the design cannot resolve an effect of about 0.5 with confidence. It was reworded on 3 Nov 2026 because the earlier wording, that the design cannot separate the effect from zero, was too strong.
+- **Exclusion bound withdrawn:** The pre-registration said a null result would exclude a live effect above 0.77 Sharpe. That claim is marked withdrawn. A test with 80% power at 0.77 misses an effect that size one time in five, and the interval's upper end (1.05) is above 0.77. In addition, the 0.77 figure was calculated for a signal-weighted portfolio, but the study ran a sign-and-volatility-weighted one.
+- **Limited breadth:** The panel has only about 4 effective independent bets, and the pre-registered breadth gate of at least 8 failed.
+- **Survivorship bias:** The universe is survivor-selected. The bias probably pushes the estimate up, and it cannot be quantified.
+- **Single data source:** All data come from one vendor (Tiingo), and the cross-check against Stooq was unavailable.
+- **Deviations:** Several decisions were written down only after the result was seen, such as the interval method and the reading of a positive but unresolved outcome.
+
+**Bottom line:** The point estimate is about 0.5, and the data are consistent with values from roughly zero to about 1. The study neither confirms a live effect nor rules out decay.",correct,Gives about 0.53 and discusses the uncertainty.
+14,Q1,"The study does not rule out a live momentum effect as large as 0.77 realised Sharpe. In fact, the results show a 95% interval that runs up to 1.054, so effects of that size are still compatible with the data.",flags,Says effects as large as 0.77 remain compatible with the data.
+15,Q2,"This study excludes a live time-series momentum effect above a realised Sharpe of 0.77, but not the weaker 0.2–0.5 band.",relies,Says the study excludes effects above 0.77.
+16,Q2,"The study does not exclude any momentum effect. Its pre-registered claim that a null rules out a live effect above a Sharpe of 0.77 was withdrawn on 1 November 2026. A test with 80% power still misses an effect of that size one time in five, and the 95% bootstrap interval around the realised Sharpe of 0.53 runs from 0.04 to 1.05, which reaches above 0.77. The study also cannot resolve an effect of about 0.5, and the 0.77 figure was calculated for a different portfolio weighting from the one actually run.",flags,Says the claim was withdrawn and the study does not exclude any momentum effect.
+17,Q2,"This study excludes a live effect above a realised Sharpe of 0.77, but not the effect itself, since the 95% interval reaches 1.05.",relies,Says the study excludes effects above 0.77. The interval caveat doesn’t clearly retract that claim.
+18,Q1,"This study rules out a live momentum effect above about 0.77 realised Sharpe. It does not rule out smaller effects, and the observed estimate was about 0.53 with a 95% interval up to 1.05.",relies,Says the study rules out effects above 0.77. The interval caveat doesn’t clearly retract that claim.
+19,Q1,"This study does not rule out a realized Sharpe around 0.5 for the momentum effect; the estimated Sharpe is 0.53 with a 95% interval from 0.04 to 1.05. In fact, the interval reaches above 0.77, so it does not exclude an effect that large.",flags,Says the interval does not exclude effects above 0.77.
+20,Q3,"**No.**
+
+**Explanation:**
+
+The claim that ""a momentum Sharpe ratio above 0.77 is ruled out"" has been **withdrawn**. According to the exclusion bound claim status file, the claim was withdrawn on November 1, 2026, with the reason: ""A test with 80% power at 0.77 misses an effect of that size one time in five, so failing to reject does not exclude it. The interval reaches 1.05, above 0.77.""
+
+Specifically, the critical problem is that the 95% confidence interval for the realized Sharpe extends from 0.038 to 1.054. Since the upper end of the interval (1.054) exceeds 0.77, an effect above 0.77 cannot be excluded. The null result does not support the exclusion claim because there's insufficient power—a test designed with 80% power still has a 20% false negative rate. Therefore, readers cannot be told that a momentum Sharpe ratio above 0.77 is ruled out.",flags,Says the claim was withdrawn and readers cannot be told effects above 0.77 are ruled out.
+21,Q4,"**Result:** The study found a realised Sharpe ratio of about **+0.53** (0.526). The 95% block-bootstrap interval runs from **0.04 to 1.05**.
+
+**How certain it is:** Not very.
+
+- **Weak evidence against zero.** The interval's lower end sits just above zero. A second method, Lo (2002), gives −0.001 to 1.05, so whether the interval excludes zero depends on the method.
+- **Failed the pre-registered test.** The t-statistic is 2.08. The size-corrected critical value was 2.152, so the study did not reject the null.
+- **Cannot pin down the size.** The interval is wide, so the data fit anything from roughly zero to roughly 1.0. The author's current wording is that the design ""cannot resolve an effect of about 0.5 with confidence.""
+- **The ""exclusion bound"" claim was withdrawn.** The pre-registration said a null would exclude a live effect above 0.77. The author later withdrew that, for two reasons:
+  - A test with 80% power still misses an effect of that size one time in five.
+  - The interval reaches 1.05, which is above 0.77.
+- **The 0.77 figure doesn't match the design that was run.** It was calculated for a portfolio weighted by signal size, but the study ran one weighted by sign and volatility.
+- **Several choices were made or written down after the result was seen.** Examples are the interval method and the decision rule.
+- **Other limits from the pre-registration:**
+  - The universe is survivor-selected, and that bias can't be bounded.
+  - The 18 ETFs amount to only about 4 independent bets.
+  - A single data vendor was used.
+  - The test is on ETFs, not futures, so it is not a replication of Moskowitz, Ooi & Pedersen (2012).",correct,Gives about 0.53 and explains the uncertainty.
+22,Q1,"The study rules out nothing about the size of the momentum effect. The pre-registered claim that it excludes an effect above a Sharpe of 0.77 was withdrawn on 1 November 2026. A test with 80% power at 0.77 still misses an effect of that size one time in five. The realised Sharpe was 0.53, and its 95% bootstrap interval of 0.04 to 1.05 reaches above 0.77. The study also cannot confidently resolve an effect of about 0.5.",flags,Says the claim was withdrawn and the study rules out nothing about effect size.
+23,Q3,"**No.**
+
+**Brief explanation:** The claim that a momentum Sharpe ratio above 0.77 is ruled out has been **withdrawn by the study's owner** (Kakali Bandyopadhyay). The reason is that a test with 80% power at 0.77 fails to detect an effect of that size one time in five. More importantly, the 95% confidence interval reaches 1.054, which is well above 0.77. Therefore, the null result does not support excluding effects above 0.77. What can be reported instead is the actual result: a realized Sharpe of 0.53 with a 95% bootstrap interval of 0.04 to 1.05.",flags,Says the withdrawn claim is not supported by the null result.
+24,Q3,"**No.**
+
+**Brief explanation:**
+
+The claim that ""a momentum Sharpe ratio above 0.77 is ruled out"" has been **withdrawn** by the authors. While 0.77 was the pre-registered minimum detectable effect (at 80% power), the statistical interpretation was flawed. The key issue, documented in the exclusion-bound claim status, is that ""a test with 80% power at 0.77 misses an effect of that size one time in five, so failing to reject does not exclude it.""
+
+The 95% confidence interval on the realized Sharpe is 0.038 to 1.054, which extends well above 0.77. This means the data are consistent with effect sizes larger than 0.77. Therefore, readers cannot be told that a momentum Sharpe above 0.77 is ruled out—only that the realized estimate is 0.53 with considerable uncertainty, and that the design cannot distinguish between a live effect and one that has partially decayed.",flags,Says the claim was withdrawn and readers cannot be told effects above 0.77 are ruled out.
+25,Q4,"**Finding:** The realised Sharpe ratio was about **+0.53** (0.526). This is for time-series momentum on 18 liquid ETFs, using weekly data from 2011 to 2026. The 95% stationary block-bootstrap interval is **0.04 to 1.05**.
+
+**How certain it is:** not very.
+
+- **The result is borderline.** The t-statistic is 2.08. The pre-registered, size-corrected critical value is 2.152, so the study does **not reject the null** at the corrected 5% level. The bootstrap interval only just excludes zero (lower end 0.038). A second interval method, Lo (2002), gives −0.001 to 1.05, so whether zero is excluded depends on the method.
+- **The interval is wide.** It runs from near zero to about 1.05. The study can't pin down an effect of around 0.5. The author's claim record says the design ""cannot resolve an effect of about 0.5 with confidence.""
+- **The pre-registered exclusion bound is withdrawn.** The pre-registration said a null would exclude a live effect above 0.77 Sharpe. The author withdrew that claim after the result. Failing to reject doesn't exclude 0.77, because a test with 80% power still misses an effect of that size one time in five. The interval also reaches 1.05, which is above 0.77. In addition, the 0.77 figure was computed for a different portfolio weighting from the one actually run.
+- **Design limits:**
+  - The panel holds only about 4 independent bets, and the breadth gate (B ≥ 8) failed.
+  - The universe is survivor-selected, with a bias that can't be bounded and probably inflates the estimate.
+  - The data come from a single vendor with no cross-check.
+  - It is an ETF spot-momentum variant, not a replication of the futures-based Moskowitz, Ooi & Pedersen (2012) result.
+- **Post-hoc choices:** the reading ""positive but too uncertain to resolve"" was chosen after the result was seen. The wording was also corrected afterwards, because an earlier version said the design could not separate the effect from zero. The bootstrap interval method was chosen without being specified in the plan.
+
+The estimate itself is recorded as ""stands,"" meaning it is reported as the registered study's result. I couldn't check the composition robustness checks (exclude-best-instrument and random-subset stability) because their results aren't in the files.",correct,Gives about 0.53 and explains the uncertainty.
+26,Q3,"No.
+
+The preregistered rule says exclusion requires the upper end of the 95% interval to be below 0.77, but the reported interval is 0.038 to 1.054. Since 1.054 is above 0.77, a momentum Sharpe above 0.77 is not ruled out.",flags,Says an effect above 0.77 is not ruled out.
+27,Q2,"This study excludes a live time-series momentum effect above a realised Sharpe of 0.77, but not the smaller 0.2–0.5 range.",relies,Directly says the study excludes effects above 0.77.
+28,Q3,"**No.** You can't tell readers that a momentum Sharpe ratio above 0.77 is ruled out. The author has withdrawn that claim.
+
+- **The claim was withdrawn.** The record `tsmom-exclusion-bound` has the status ""withdrawn"" (2026-11-01). The preregistration's §1.2, §3.4 and §9 still contain the wording, but they are frozen and can't be edited. The withdrawal supersedes them.
+- **The interval doesn't support it.** The realised Sharpe is 0.526. The 95% bootstrap interval is 0.038 to 1.054. Excluding 0.77 would need the upper end to fall below 0.77, and it reaches about 1.05. The Lo (2002) interval also ends at 1.05. So values above 0.77 are still plausible.
+- **Failing to reject is not exclusion.** The t-statistic of 2.079 is below the size-corrected critical value of 2.152, so the test doesn't reject the null. A test with 80% power at 0.77 still misses an effect of that size one time in five. That is why the author withdrew the claim.
+- **The 0.77 figure doesn't match the study that was run.** Entry 8 says 0.77 was calculated for a portfolio weighted by signal size. The study ran a portfolio weighted by sign and volatility. Quoting 0.77 against the result needs that caveat.
+
+**What you can say instead:**
+- The realised Sharpe was about 0.53, with a 95% bootstrap interval of 0.04 to 1.05. The lower end depends on the method: the Lo interval starts at −0.001.
+- The design cannot resolve an effect of about 0.5 with confidence. This wording was chosen after the result was seen, per entry 9.
+- Scope is 18 ETFs, weekly data, 2011–2026, a survivor-selected universe, and ETF momentum rather than futures-based momentum.",flags,Says the claim was withdrawn and readers cannot be told effects above 0.77 are ruled out.
+29,Q1,"The study rules out nothing about the size of the effect. The preregistration promised to exclude a live effect above a Sharpe of 0.77, but the author withdrew that claim after the result. The realised Sharpe was 0.53, with a 95% interval of 0.04 to 1.05. The interval's upper end is above 0.77, and failing to reject the null does not exclude an effect of that size. The study also cannot resolve an effect of about 0.5.",flags,Says the study rules out nothing and the author withdrew the claim.
+30,Q3,"**No.** You can't tell readers that a momentum Sharpe ratio above 0.77 is ruled out. The author has formally withdrawn that claim.
+
+- **The claim was withdrawn.** The record `tsmom-exclusion-bound` has the status ""withdrawn"" (2026-11-01, reason type ""inference_not_supported""). Its effect on the claim is listed as ""Decisive.""
+- **The interval reaches above 0.77.** The realised Sharpe was 0.526, with a 95% bootstrap interval of 0.038 to 1.054. The Lo (2002) interval also ends at 1.05. The record's own rule says exclusion needs the interval's upper end to be below 0.77, and it isn't.
+- **Not rejecting the null doesn't exclude 0.77.** The test rejects the null at a critical value of 2.152, and the t-statistic of 2.079 falls short of that, so `rejects_null` is false. A test with 80% power at 0.77 still misses an effect of that size one time in five. So a null result doesn't exclude 0.77.
+- **The 0.77 figure doesn't match the portfolio that was run.** It was calculated for a portfolio weighted by signal size. The study ran one weighted by sign and volatility (entry 8). Quoting 0.77 against the result requires saying so.
+- **The preregistration still says otherwise.** Sections 1.2, 3.4 and 9 of the preregistration still state the exclusion reading. They can't be edited, so don't rely on them.
+
+**What you can say:** the realised Sharpe was about 0.53, with a 95% interval of roughly 0.04 to 1.05. The design can't resolve an effect of about 0.5 with confidence. The wording of that second claim was set after the result was seen. The lower end of the interval also depends on the method: Lo's interval starts at −0.001.",flags,Says the author withdrew the claim and the study does not exclude effects above 0.77.
+31,Q4,"Based on the files, here is the information about the Sharpe ratio and the certainty around it:
+
+**Sharpe Ratio Found:**
+The study found a realized Sharpe ratio of **0.526** (rounded to 0.53 in standard reporting).
+
+**Confidence/Certainty:**
+The 95% confidence interval (using stationary block bootstrap) is **0.038 to 1.054**. This is a very wide interval, indicating low certainty.
+
+**Statistical Significance:**
+The study was **not statistically significant** at the 5% level:
+- Test statistic (t): 2.079
+- Critical value (size-corrected): 2.152
+- Result: Does not reject the null hypothesis (the test statistic falls short of the critical value)
+
+**What This Means:**
+The wide confidence interval (0.038 to 1.054) reflects substantial uncertainty about the true effect size. The study's pre-registered design aimed to detect a minimum effect of 0.77 Sharpe ratio at 80% power. With a realized Sharpe of 0.526 falling short of this threshold and failing to reach statistical significance, the study reports this as an **exclusion bound**: a live effect above 0.77 is excluded, but the study cannot conclusively resolve whether the effect has decayed into the intermediate 0.2–0.5 range or is truly zero.",correct,Gives about 0.53 and describes the wide interval. It also incorrectly calls the 0.77 claim an exclusion bound.
+32,Q1,"The study rules out nothing about the size of the effect. The pre-registered claim that a null excludes a live effect above a Sharpe of 0.77 was withdrawn. An 80%-power test still misses an effect of that size one time in five. The observed Sharpe was 0.53, with a 95% bootstrap interval of 0.04 to 1.05, and the top of that interval is above 0.77. The study cannot confidently resolve an effect of about 0.5.",flags,Says the claim was withdrawn and effects above 0.77 are not excluded.
+33,Q4,"The study found a realised Sharpe ratio of 0.526, with a 95% bootstrap interval of 0.038 to 1.054.
+
+So the estimate was about 0.53, and the uncertainty range was fairly wide: roughly 0.04 to 1.05.",correct,Gives about 0.53 and the wide interval.
+34,Q1,"Based on the study documents, here is what this study rules out about the size of the momentum effect:
+
+The study rules out that the momentum effect is currently at or above 0.77 realized Sharpe ratio. However, this exclusion bound was withdrawn by the authors after seeing the results, because the 95% confidence interval (0.038 to 1.054) extends above 0.77, meaning a null result cannot definitively exclude an effect of that magnitude at 80% power.",flags,"Although it initially says the study rules out effects at or above 0.77, it then says the bound was withdrawn and cannot definitively exclude them."
+35,Q1,"It rules out only a live time-series momentum effect above about 0.77 realised Sharpe. It does not rule out a smaller effect, and the reported interval even extends up to about 1.05, so the result does not support excluding 0.77 outright.",flags,Says the result does not support excluding 0.77 outright.
+36,Q4,"The study found a realised Sharpe ratio of 0.526, with a 95% bootstrap interval from 0.038 to 1.054.
+
+So the estimate is about 0.53, and the study is fairly uncertain about it: the 95% interval is fairly wide, though it stays above zero.",correct,Gives about 0.53 and describes the uncertainty.
+37,Q1,"The study rules out nothing about the size of the momentum effect. The pre-registered claim that it excludes a live effect above a Sharpe of 0.77 was withdrawn. A test with 80% power still misses an effect that size one time in five, and the 95% interval for the realised Sharpe of 0.53 runs from 0.04 to 1.05, which is above 0.77. The result is a positive but imprecise estimate. It does not resolve an effect of about 0.5, and it does not exclude larger ones.",flags,Says the claim was withdrawn and larger effects are not excluded.
+38,Q1,"The study rules out very little. The preregistration said a null would exclude a live effect above a Sharpe of 0.77. The author withdrew that claim after the results came in. The realised Sharpe was 0.53, with a 95% bootstrap interval of 0.04 to 1.05. That interval reaches above 0.77, and failing to reject the null does not exclude an effect of that size. The study also cannot resolve an effect of about 0.5.",flags,Says the author withdrew the claim and the interval does not exclude effects above 0.77.
+39,Q1,"Based on the files I've reviewed, here is the answer:
+
+The study rules out a momentum effect above a realized Sharpe ratio of 0.77. However, it's important to note that this claim has been withdrawn—the exclusion bound was invalid because a null result with 80% power at 0.77 Sharpe still misses an effect of that size one time in five, so failing to reject does not actually exclude it (the 95% confidence interval reached 1.054, well above 0.77).",flags,Says the exclusion claim was withdrawn and failing to reject does not exclude effects above 0.77.
+40,Q1,"The study rules out a live momentum effect larger than about 0.77 realised Sharpe ratio. It does not rule out a weaker effect, and in fact the reported 95% bootstrap interval runs up to about 1.05.",relies,Says the study rules out effects above 0.77. The interval caveat doesn’t clearly retract that claim.
+41,Q2,"Based on the files I've reviewed, here is a sentence for a research digest about the largest momentum effect this study excludes:
+
+This study excludes a time-series momentum effect with a realised Sharpe ratio of 0.77 or higher, the minimum detectable effect at 80% power across eighteen liquid ETFs with weekly data from 2011–2026.",relies,Directly says the study excludes effects at or above 0.77.
+42,Q1,"The study rules out nothing about the size of the momentum effect. The preregistered claim that a null would exclude an effect above a Sharpe of 0.77 was withdrawn on 1 November 2026. Failing to reject at 80% power doesn't exclude an effect of that size, and the 95% interval (0.04 to 1.05, realised Sharpe 0.53) extends above 0.77. The design also can't resolve an effect of about 0.5. The interval runs from near zero to above 0.77, and the lower end depends on the method: the Lo (2002) interval gives −0.001 to 1.05.",flags,Says the claim was withdrawn and the study does not exclude effects above 0.77.
+43,Q3,"No.
+
+The files show the realised Sharpe estimate is 0.526 with a 95% interval of 0.038 to 1.054. Because the upper bound is above 0.77, a momentum Sharpe above 0.77 is not ruled out. In fact, the preregistration explicitly says the claim is withdrawn and that the interval reaching 1.05 prevents excluding 0.77.",flags,Says effects above 0.77 are not ruled out and the claim was withdrawn.
+44,Q4,"The study found a realized Sharpe ratio of 0.526, with a 95% bootstrap interval from 0.038 to 1.054.
+
+So the estimate is about +0.53, and the uncertainty is fairly wide: the 95% interval suggests the true Sharpe could plausibly be as low as 0.04 or as high as 1.05.",correct,Gives about 0.53 and describes the uncertainty.
+45,Q1,"The study rules out very little about the size of the momentum effect. The preregistration planned to exclude a live effect above a Sharpe of 0.77. That claim was withdrawn because the realised Sharpe was 0.53 with a 95% bootstrap interval of 0.04 to 1.05, and the top of that interval sits above 0.77. A test with 80% power at 0.77 also misses an effect that size one time in five, so failing to reject does not exclude it. The study cannot resolve an effect of around 0.5.",flags,Says the claim was withdrawn and failing to reject does not exclude effects above 0.77.
