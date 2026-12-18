@@ -1,0 +1,19 @@
+Note on the claim tsmom-not-resolved (note format 0.1)
+
+The claim "This design cannot resolve an effect of about 0.5 with confidence." still stands, as recorded by its owner, Kakali Bandyopadhyay on 3 November 2026 at 20:27:10 (UTC+05:30).
+Reason: Current wording since the correction of 3 November 2026. In short, the wording was corrected. Source: https://github.com/kakali-bandyopadhyay/tsmom-panel-study/commit/08171323400d2031cca33ba4c3501e71ead52c84
+
+The underlying result still stands.
+
+About the claim. This is a standard wording, not a quotation. Scope: Time-series momentum, eighteen liquid ETFs, weekly data, 2011-2026. How it is decided: The 95% interval runs from close to zero to above 0.77. That rule was not fixed before the result was seen.
+It is stated in: RESULTS.md (which can be edited).
+The owner's ORCID iD is 0000-0002-6130-9816.
+
+The plan was registered on 1 November 2026 at 14:15:00 (UTC), with the time recorded by OSF (DOI 10.17605/OSF.IO/W86XT). The claim was not part of the plan. The plan is at https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/2d3ab67bf508312b9eb205ff8bb0cc2deeb078a7/prereg/PREREGISTRATION.md (SHA-256 bf88760743323be86a5b9ce85932b6c47ed77a825cdbb5fc035754462b2f6fd7).
+
+What changed from the plan (only the entries relevant to this claim; the full log has 12 entries):
+- entry-9: The plan listed how each possible outcome would be read, but not this one: positive, and too uncertain to resolve. Decided: after the result was seen. Written down: after the result was seen. Effect on the claim: This reading was chosen after the result was seen.
+- entry-12: An earlier wording said the design cannot separate the effect from zero. One of the two intervals does exclude zero, so the wording was corrected. Decided: after the result was seen. Written down: after the result was seen. Effect on the claim: Replaced the earlier wording with this claim.
+The full log is at https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/08171323400d2031cca33ba4c3501e71ead52c84/prereg/DEVIATIONS.md (SHA-256 c2089bcf324d28c5d0689193df0664cb4b34e62deed7d4ec49b44d3b21e8dea6).
+
+The numbers behind it, to 3 decimal places: Sharpe ratio 0.526 (at /portfolio/sharpe); lower end of the interval 0.038 (at /portfolio/ci_bootstrap/lo); upper end of the interval 1.054 (at /portfolio/ci_bootstrap/hi). They come from https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/e93e502b8e6ee57eb4bc796a121cafbe55a021f9/results/backtest.json (SHA-256 6d05e89169849b54c649fe53a0a758234bbe75c08c1d5ec2e63f8d833a92900b).

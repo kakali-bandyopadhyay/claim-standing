@@ -1,0 +1,10 @@
+{
+  "invented": true,
+  "mean_difference_words": 0.4,
+  "interval_95": [
+    -0.3,
+    1.1
+  ],
+  "p_value": 0.24,
+  "rejects_null": false
+}

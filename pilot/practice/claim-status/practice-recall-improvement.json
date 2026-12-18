@@ -1,0 +1,83 @@
+{
+  "invented": true,
+  "record_version": "0.1",
+  "claim_id": "practice-recall-improvement",
+  "claim": {
+    "text": "A two-minute nature-sound break reliably improves word recall.",
+    "text_is": "canonical_wording_not_a_quotation",
+    "scope": "Invented adult volunteer word-recall study.",
+    "decided_by": "The full 95% interval must be above zero.",
+    "decided_by_fixed_before_result": true,
+    "also_worded_as": [],
+    "stated_in": [
+      {
+        "where": "Invented preregistration, section 1",
+        "can_be_edited": false
+      }
+    ]
+  },
+  "owner": {
+    "name": "Example Person",
+    "orcid": "0000-0000-0000-0000"
+  },
+  "plan": {
+    "registered": true,
+    "doi": "invented-doi",
+    "registered_at": "2026-12-01T09:00:00Z",
+    "timestamped_by": "Invented registry",
+    "file": "practice/PREREGISTRATION.md",
+    "sha256": "invented-hash",
+    "claim_in_plan": true
+  },
+  "deviations": [
+    {
+      "id": "practice-entry-1",
+      "what": "The observed interval included zero.",
+      "decided": "after_result",
+      "decided_supported_by": "invented-study-record",
+      "written_down": "after_result",
+      "effect_on_claim": "The claim was withdrawn."
+    }
+  ],
+  "deviations_log": {
+    "file": "invented",
+    "sha256": "invented",
+    "entries_in_log": 1,
+    "listed_here": "all invented entries relevant to this claim"
+  },
+  "evidence": {
+    "file": "practice/results.json",
+    "sha256": "invented",
+    "result_status": "stands",
+    "values": [
+      {
+        "name": "mean_difference_words",
+        "pointer": "/mean_difference_words",
+        "value": 0.4
+      },
+      {
+        "name": "interval_low",
+        "pointer": "/interval_95/0",
+        "value": -0.3
+      },
+      {
+        "name": "interval_high",
+        "pointer": "/interval_95/1",
+        "value": 1.1
+      }
+    ],
+    "decimal_places": 1
+  },
+  "standing": [
+    {
+      "status": "withdrawn",
+      "date": "2026-12-17",
+      "by": "0000-0000-0000-0000",
+      "reason_type": "evidence_does_not_meet_rule",
+      "reason": "The interval includes zero.",
+      "source": "Invented practice record."
+    }
+  ],
+  "still_holds": [],
+  "dependents": []
+}

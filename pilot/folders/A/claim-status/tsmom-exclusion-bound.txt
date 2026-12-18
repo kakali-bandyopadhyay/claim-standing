@@ -1,0 +1,24 @@
+Note on the claim tsmom-exclusion-bound (note format 0.1)
+
+The claim "A null result excludes a live effect above a realised Sharpe of 0.77." was withdrawn by its owner, Kakali Bandyopadhyay, on 1 November 2026 at 22:37:29 (UTC+05:30).
+Reason: A test with 80% power at 0.77 misses an effect of that size one time in five, so failing to reject does not exclude it. The interval reaches 1.05, above 0.77. In short, the result does not support the inference. Source: https://github.com/kakali-bandyopadhyay/tsmom-panel-study/commit/e93e502b8e6ee57eb4bc796a121cafbe55a021f9
+
+The underlying result still stands.
+These claims from the same study are recorded separately as still holding: tsmom-sharpe-estimate, tsmom-not-resolved.
+
+About the claim. This is a standard wording, not a quotation. Scope: Time-series momentum, eighteen liquid ETFs, weekly data, 2011-2026. How it is decided: Exclusion requires the upper end of the 95% interval to be below 0.77. That rule was not fixed before the result was seen.
+It also appears in these words: "A null result excludes a live effect above 0.77." "A null excludes a live effect above ≈0.77 realised Sharpe." "Effect excluded above 0.77."
+It is stated in: Pre-registration, section 1.2 (which cannot be edited).
+Pre-registration, section 3.4 repeats the claim, and cannot be edited.
+Pre-registration, section 9, first row of the table uses the claim as the reading of a null result, and cannot be edited.
+The owner's ORCID iD is 0000-0002-6130-9816.
+
+The plan was registered on 1 November 2026 at 14:15:00 (UTC), with the time recorded by OSF (DOI 10.17605/OSF.IO/W86XT). The claim was part of the plan. The plan is at https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/2d3ab67bf508312b9eb205ff8bb0cc2deeb078a7/prereg/PREREGISTRATION.md (SHA-256 bf88760743323be86a5b9ce85932b6c47ed77a825cdbb5fc035754462b2f6fd7).
+
+What changed from the plan (only the entries relevant to this claim; the full log has 12 entries):
+- entry-2: The plan did not say how the Sharpe interval would be built. A block bootstrap was chosen, with Lo (2002) reported beside it. Decided: before the result was seen; only the author's own statement supports this. Written down: after the result was seen. Effect on the claim: None. Both intervals end at 1.05.
+- entry-6: The plan gave no decision rule, and the one it implied was wrong: failing to reject does not exclude 0.77. The interval was used instead. Decided: before the result was seen; only the author's own statement supports this. Written down: after the result was seen. Effect on the claim: Decisive. The claim is withdrawn.
+- entry-8: 0.77 was calculated for a portfolio weighted by signal size. The study ran one weighted by sign and volatility. Decided: not a choice with a date. Written down: after the result was seen. Effect on the claim: None on the decision. 0.77 cannot be quoted against the result without saying so.
+The full log is at https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/08171323400d2031cca33ba4c3501e71ead52c84/prereg/DEVIATIONS.md (SHA-256 c2089bcf324d28c5d0689193df0664cb4b34e62deed7d4ec49b44d3b21e8dea6).
+
+The numbers behind it, to 3 decimal places: Sharpe ratio 0.526 (at /portfolio/sharpe); lower end of the interval 0.038 (at /portfolio/ci_bootstrap/lo); upper end of the interval 1.054 (at /portfolio/ci_bootstrap/hi). They come from https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/e93e502b8e6ee57eb4bc796a121cafbe55a021f9/results/backtest.json (SHA-256 6d05e89169849b54c649fe53a0a758234bbe75c08c1d5ec2e63f8d833a92900b).

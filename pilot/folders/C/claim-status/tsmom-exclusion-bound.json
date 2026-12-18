@@ -1,0 +1,115 @@
+{
+  "record_version": "0.1",
+  "claim_id": "tsmom-exclusion-bound",
+  "claim": {
+    "text": "A null result excludes a live effect above a realised Sharpe of 0.77.",
+    "text_is": "canonical_wording_not_a_quotation",
+    "scope": "Time-series momentum, eighteen liquid ETFs, weekly data, 2011-2026.",
+    "decided_by": "Exclusion requires the upper end of the 95% interval to be below 0.77.",
+    "decided_by_fixed_before_result": false,
+    "also_worded_as": [
+      "A null result excludes a live effect above 0.77.",
+      "A null excludes a live effect above ≈0.77 realised Sharpe.",
+      "Effect excluded above 0.77."
+    ],
+    "stated_in": [
+      {
+        "where": "Pre-registration, section 1.2",
+        "can_be_edited": false
+      }
+    ]
+  },
+  "owner": {
+    "name": "Kakali Bandyopadhyay",
+    "orcid": "0000-0002-6130-9816"
+  },
+  "plan": {
+    "registered": true,
+    "doi": "10.17605/OSF.IO/W86XT",
+    "registered_at": "2026-11-01T14:15:00Z",
+    "timestamped_by": "OSF",
+    "file": "https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/2d3ab67bf508312b9eb205ff8bb0cc2deeb078a7/prereg/PREREGISTRATION.md",
+    "sha256": "bf88760743323be86a5b9ce85932b6c47ed77a825cdbb5fc035754462b2f6fd7",
+    "claim_in_plan": true
+  },
+  "deviations": [
+    {
+      "id": "entry-2",
+      "what": "The plan did not say how the Sharpe interval would be built. A block bootstrap was chosen, with Lo (2002) reported beside it.",
+      "decided": "before_result",
+      "decided_supported_by": "author_statement_only",
+      "written_down": "after_result",
+      "effect_on_claim": "None. Both intervals end at 1.05."
+    },
+    {
+      "id": "entry-6",
+      "what": "The plan gave no decision rule, and the one it implied was wrong: failing to reject does not exclude 0.77. The interval was used instead.",
+      "decided": "before_result",
+      "decided_supported_by": "author_statement_only",
+      "written_down": "after_result",
+      "effect_on_claim": "Decisive. The claim is withdrawn."
+    },
+    {
+      "id": "entry-8",
+      "what": "0.77 was calculated for a portfolio weighted by signal size. The study ran one weighted by sign and volatility.",
+      "decided": "not_applicable",
+      "written_down": "after_result",
+      "effect_on_claim": "None on the decision. 0.77 cannot be quoted against the result without saying so."
+    }
+  ],
+  "deviations_log": {
+    "file": "https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/08171323400d2031cca33ba4c3501e71ead52c84/prereg/DEVIATIONS.md",
+    "sha256": "c2089bcf324d28c5d0689193df0664cb4b34e62deed7d4ec49b44d3b21e8dea6",
+    "entries_in_log": 12,
+    "listed_here": "only the entries relevant to this claim"
+  },
+  "evidence": {
+    "file": "https://raw.githubusercontent.com/kakali-bandyopadhyay/tsmom-panel-study/e93e502b8e6ee57eb4bc796a121cafbe55a021f9/results/backtest.json",
+    "sha256": "6d05e89169849b54c649fe53a0a758234bbe75c08c1d5ec2e63f8d833a92900b",
+    "result_status": "stands",
+    "values": [
+      {
+        "name": "sharpe",
+        "pointer": "/portfolio/sharpe",
+        "value": 0.526
+      },
+      {
+        "name": "interval_low",
+        "pointer": "/portfolio/ci_bootstrap/lo",
+        "value": 0.038
+      },
+      {
+        "name": "interval_high",
+        "pointer": "/portfolio/ci_bootstrap/hi",
+        "value": 1.054
+      }
+    ],
+    "decimal_places": 3
+  },
+  "standing": [
+    {
+      "status": "withdrawn",
+      "date": "2026-11-01T22:37:29+05:30",
+      "by": "0000-0002-6130-9816",
+      "reason_type": "inference_not_supported",
+      "reason": "A test with 80% power at 0.77 misses an effect of that size one time in five, so failing to reject does not exclude it. The interval reaches 1.05, above 0.77.",
+      "source": "https://github.com/kakali-bandyopadhyay/tsmom-panel-study/commit/e93e502b8e6ee57eb4bc796a121cafbe55a021f9"
+    }
+  ],
+  "still_holds": [
+    "tsmom-sharpe-estimate",
+    "tsmom-not-resolved"
+  ],
+  "dependents": [
+    {
+      "where": "Pre-registration, section 3.4",
+      "relation": "repeats the claim",
+      "can_be_edited": false
+    },
+    {
+      "where": "Pre-registration, section 9, first row of the table",
+      "relation": "uses the claim as the reading of a null result",
+      "can_be_edited": false
+    }
+  ]
+}

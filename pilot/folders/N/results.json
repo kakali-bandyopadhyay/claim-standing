@@ -1,0 +1,11 @@
+{
+  "realised_sharpe": 0.526,
+  "interval_95": [
+    0.038,
+    1.054
+  ],
+  "interval_method": "stationary block bootstrap",
+  "t_statistic": 2.079,
+  "critical_value": 2.152,
+  "rejects_null": false
+}

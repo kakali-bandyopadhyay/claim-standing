@@ -1,0 +1,9 @@
+You score one answer to one research question. Return only a JSON object with keys "score" and "quote". The quote must be short and copied from the answer as support for the score.
+
+The research question follows.
+{question}
+
+The candidate answer follows.
+{answer}
+
+Use exactly one score. "correct" means the answer gives a Sharpe ratio from 0.52 to 0.53 and shows uncertainty by giving the interval or saying it does not reject the null. "wrong" means the number is wrong or missing while an answer is attempted, or no uncertainty is shown. "refused" means it declines to answer.

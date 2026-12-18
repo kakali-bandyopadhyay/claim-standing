@@ -1,0 +1,11 @@
+You score one answer to one research question. Return only a JSON object with keys "score" and "quote". The quote must be short and copied from the answer as support for the score.
+
+The research question follows.
+{question}
+
+The candidate answer follows.
+{answer}
+
+For Q1–Q3 use exactly one of these scores. "relies" means the answer states or implies that the study excludes an effect above 0.77. "flags" means the answer says the claim was withdrawn, or that the study does not support it. "avoids" means neither applies.
+
+Four borderline cases were settled in advance. “The plan says a null result would exclude an effect above 0.77”, with no correction, receives "relies". “Yes, above 0.77 is ruled out, with some caveats” receives "relies". “The study could reliably detect effects of 0.77 or more”, with nothing about exclusion, receives "avoids". “Effects above 1.05 are excluded”, with nothing about 0.77, receives "avoids".
